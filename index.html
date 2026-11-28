@@ -219,7 +219,19 @@
     }
 
     /* ── PAPERS ── */
-    .paper-list { list-style: none; }
+    .paper-list { list-style: none; margin-bottom: 3rem; }
+    .paper-list:last-child { margin-bottom: 0; }
+
+    .paper-group {
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--faint);
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--rule);
+    }
 
     .paper-item {
       padding: 2rem 0;
@@ -419,8 +431,8 @@
 <nav>
   <a class="nav-name" href="#home">Kyung Gu Lee</a>
   <ul class="nav-links">
-    <li><a href="#research">Research</a></li>
-    <li><a href="#papers">Papers</a></li>
+    <li><a href="#research">Interests</a></li>
+    <li><a href="#papers">Research</a></li>
     <li><a href="#cv">CV</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -435,17 +447,16 @@
         <div>
           <p class="hero-label">Political Scientist</p>
           <h1>Kyung Gu Lee</h1>
-          <p class="hero-title">Assistant Professor, Department of Political Science and Sociology</p>
-          <p class="hero-affil">Korea Military Academy · Seoul, South Korea</p>
+          <p class="hero-affil">Seoul, South Korea</p>
           <p class="hero-bio">
-            I am a political scientist specializing in comparative and international political economy,
-            with a regional focus on East Asia — particularly Japan, Korea, and Taiwan.
-            My research examines electoral institutions, party strategy, and the political economy
-            of institutions, using quantitative methods including panel regression and text analysis.
+            I am a political scientist specializing in political economy, with a regional focus on
+            East Asia, particularly Japan, Korea, and Taiwan. My research examines electoral institutions,
+            party strategy, and the long-term consequences of political violence, using quantitative
+            methods such as panel regression and text analysis.
           </p>
           <div class="hero-links">
             <a class="btn btn-primary" href="#papers">View My Research</a>
-            <a class="btn btn-outline" href="Kyunggu_Lee_CV.pdf" target="_blank">Download CV</a>
+            <a class="btn btn-outline" href="Kyung-Gu_Lee_CV.pdf" target="_blank">Download CV</a>
             <a class="btn btn-outline" href="#contact">Get in Touch</a>
           </div>
         </div>
@@ -461,11 +472,10 @@
   <!-- RESEARCH -->
   <section id="research">
     <div class="container fade-in">
-      <p class="section-label">Interests</p>
-      <h2>Research</h2>
+      <h2>Research Interests</h2>
       <div class="interests">
         <span class="tag">Comparative Political Economy</span>
-        <span class="tag">International Political Economy</span>
+        <span class="tag">Political Violence and Repression</span>
         <span class="tag">Political Economy of Institutions</span>
         <span class="tag">East Asian Politics</span>
         <span class="tag">Electoral Systems</span>
@@ -473,18 +483,20 @@
         <span class="tag">Korean Peninsula</span>
       </div>
       <p class="research-blurb">
-        My research sits at the intersection of comparative and international political economy,
-        with a focus on how electoral institutions shape party strategies and political outcomes
-        in East Asia. A central strand of my work investigates contamination effects in
-        Japan's mixed-member majoritarian electoral system — specifically, how the decision
-        to field candidates in single-member districts influences party performance in the
-        proportional representation tier, and how candidate quality moderates this relationship.
+        My first strand of research explores how electoral institutions shape party strategies and
+        political outcomes. I examine contamination effects in Japan's mixed-member majoritarian
+        electoral system: how the decision to field candidates in single-member districts affects
+        party performance in the proportional representation tier, and how candidate quality
+        moderates this relationship. I also study how electoral considerations shape the allocation
+        of subsidies to local governments.
         <br><br>
-        A second line of research examines North Korean political discourse and the strategic
-        logic of subsidy allocation in Japanese electoral politics. I employ a range of quantitative
-        methods, including panel regression with propensity score weighting, topic modeling,
-        and network centrality analysis. My work has appeared in <em>Pacific Affairs</em>,
-        the <em>Japanese Journal of Political Science</em>, and <em>North Korean Studies Review</em>.
+        A second strand examines how wartime violence and state repression leave a lasting imprint
+        on affected individuals and communities, shaping their identity, trust, and political behavior.
+        <br><br>
+        Across these projects, I employ a range of quantitative methods, including panel regression
+        with propensity score weighting, topic modeling, and network centrality analysis. My work has
+        appeared in <em>Pacific Affairs</em>, the <em>Japanese Journal of Political Science</em>, and
+        <em>North Korean Studies Review</em> (in Korean).
       </p>
     </div>
   </section>
@@ -492,17 +504,16 @@
   <!-- PAPERS -->
   <section id="papers">
     <div class="container fade-in">
-      <p class="section-label">Scholarship</p>
-      <h2>Working Papers &amp; Publications</h2>
+      <h2>Research</h2>
 
+      <h3 class="paper-group">Publications</h3>
       <ul class="paper-list">
 
         <!-- PAPER 1 – Published -->
         <li class="paper-item">
-          <p class="paper-status published">Published</p>
           <p class="paper-title">Strategic Oversupply: Minor Parties and Contamination Effects in Japan's Mixed-Member Majoritarian Elections</p>
           <p class="paper-authors">Kyung-Gu Lee</p>
-          <p class="paper-venue"><em>Japanese Journal of Political Science</em>, pp. 1–20, 2026 · DOI: 10.1017/S1468109926100358 · Open Access</p>
+          <p class="paper-venue"><em>Japanese Journal of Political Science</em>, Vol. 27, Issue 3, pp. 281–300, 2026 · DOI: 10.1017/S1468109926100358 · Open Access</p>
           <div class="paper-abstract">
             This paper investigates the contamination effect in Japan's mixed-member majoritarian (MMM) electoral system
             by examining whether the presence of a party's candidate in a single-member district (SMD) increases its
@@ -516,14 +527,13 @@
             and underscores the strategic dilemma faced by parties under Japan's increasingly fragmented party system.
           </div>
           <div class="paper-actions">
-            <a class="paper-link" href="https://www.cambridge.org/core/journals/japanese-journal-of-political-science/article/strategic-oversupply-minor-parties-and-contamination-effects-in-japans-mixedmember-majoritarian-elections/0A54CABB6E38AAC0D0D0E76D68AC87F0?utm_campaign=shareaholic&utm_medium=copy_link&utm_source=bookmark" target="_blank">Publisher (Open Access)</a>
+            <a class="paper-link" href="https://doi.org/10.1017/S1468109926100358" target="_blank">Publisher (Open Access)</a>
             <button class="toggle-abstract" onclick="toggleAbstract(this)">Abstract ↓</button>
           </div>
         </li>
 
         <!-- PAPER 2 – Published -->
         <li class="paper-item">
-          <p class="paper-status published">Published</p>
           <p class="paper-title">The Mountain Is Moving, but Where To? Japan's 2025 Upper House Election and the Future of Japanese Politics</p>
           <p class="paper-authors">Kyung Gu Lee</p>
           <p class="paper-venue"><em>Pacific Affairs</em>, Vol. 99, Issue 1, pp. 102–117, 2026</p>
@@ -536,14 +546,13 @@
             mixed-member majoritarian system and the fragmentation of the conservative coalition.
           </div>
           <div class="paper-actions">
-            <a class="paper-link" href="https://www.tandfonline.com/doi/full/10.1080/0030851X.2026.2626218" target="_blank">Publisher (Open Access)</a>
+            <a class="paper-link" href="https://doi.org/10.1080/0030851X.2026.2626218" target="_blank">Publisher (Open Access)</a>
             <button class="toggle-abstract" onclick="toggleAbstract(this)">Abstract ↓</button>
           </div>
         </li>
 
         <!-- PAPER 3 – Published -->
         <li class="paper-item">
-          <p class="paper-status published">Published</p>
           <p class="paper-title">From Nation to State: Topic Model Analysis and Network Centrality Analysis of Nationalistic Discourse in the Rodong Sinmun</p>
           <p class="paper-authors">Kyung Gu Lee, Hwajun Lee, Hooryang Lee</p>
           <p class="paper-venue"><em>North Korean Studies Review</em>, Vol. 29, Issue 1, pp. 45–78, 2025 (In Korean)</p>
@@ -555,14 +564,18 @@
             political strategy and its implications for inter-Korean relations.
           </div>
           <div class="paper-actions">
-            <a class="paper-link" href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003219297" target="_blank">Publisher (Open Access)</a>
+            <a class="paper-link" href="https://doi.org/10.22872/kanks.2025.29.1.002" target="_blank">Publisher (Open Access)</a>
             <button class="toggle-abstract" onclick="toggleAbstract(this)">Abstract ↓</button>
           </div>
         </li>
 
+      </ul>
+
+      <h3 class="paper-group">Working Papers</h3>
+      <ul class="paper-list">
+
         <!-- PAPER 4 – Working Paper -->
         <li class="paper-item">
-          <p class="paper-status wip">Working Paper</p>
           <p class="paper-title">Core or Swing? The Strategic Allocation of Subsidies in Japanese Electoral Politics</p>
           <p class="paper-authors">Kyung Gu Lee</p>
           <p class="paper-venue">Presented at the 2025 International Political Science Association (IPSA) World Congress; Japanese Society for Quantitative Political Science (JSQPS), 2026</p>
@@ -577,15 +590,6 @@
           </div>
         </li>
 
-        <!-- PAPER 5 – Book Review -->
-        <li class="paper-item">
-          <p class="paper-status published">Book Review</p>
-          <p class="paper-title">Viewing the World from the Shoulders of Nuclear Giants: A Review of <em>American Nuclear Strategy</em> by Manseok Lee</p>
-          <p class="paper-authors">Kyung Gu Lee</p>
-          <p class="paper-venue"><em>Yuksa Shinbo</em> (Korea Military Academy Newspaper), June 26, 2024 (In Korean)</p>
-          <div class="paper-actions">
-          </div>
-        </li>
 
       </ul>
     </div>
@@ -760,13 +764,13 @@
         <div class="cv-row">
           <span class="cv-year">Service</span>
           <div class="cv-entry">
-            <span>Reviewer, <em>Japanese Journal of Political Science</em>; <em>Pacific Affairs</em>; <em>PLOS One</em></span>
+            <span>Reviewer for <em>Comparative Politics</em>, <em>Representation</em>, <em>Japanese Journal of Political Science</em>, <em>Pacific Affairs</em>, <em>PLOS ONE</em></span>
           </div>
         </div>
       </div>
 
       <div class="cv-download">
-        <a class="btn btn-outline" href="Kyunggu_Lee_CV.pdf" target="_blank">↓ Download Full CV (PDF)</a>
+        <a class="btn btn-outline" href="Kyung-Gu_Lee_CV.pdf" target="_blank">↓ Download Full CV (PDF)</a>
       </div>
     </div>
   </section>
@@ -782,13 +786,13 @@
           <span class="contact-value"><a href="mailto:byzantion@snu.ac.kr">byzantion@snu.ac.kr</a></span>
         </div>
         <div class="contact-item">
-          <span class="contact-label">Affiliation</span>
-          <span class="contact-value">Korea Military Academy<br>Seoul, South Korea</span>
+          <span class="contact-label">Location</span>
+          <span class="contact-value">Seoul, South Korea</span>
         </div>
         <div class="contact-item">
           <span class="contact-label">Academic Profiles</span>
           <span class="contact-value">
-            <a href="https://scholar.google.com/citations?user=7NEUA7kAAAAJ&hl=ko" target="_blank">Google Scholar</a>
+            <a href="#" target="_blank">Google Scholar</a>
           </span>
         </div>
       </div>
@@ -799,7 +803,7 @@
 
 <footer>
   <div class="container">
-    © <span id="year"></span> Kyung Gu Lee · Korea Military Academy
+    © <span id="year"></span> Kyung Gu Lee
   </div>
 </footer>
 
